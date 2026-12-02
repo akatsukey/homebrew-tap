@@ -1,6 +1,6 @@
 cask "ignamux" do
-  version "4.18.1"
-  sha256 "37fc5a9f12765b0bcfc8a272cff5fa921d262b41370427cea8b986afd57ec3ec"
+  version "4.18.2"
+  sha256 "72929a566362ec403b34e7d926ecb850ec3ffe3e305ae1021e97c3336a5756c4"
 
   url "https://github.com/akatsukey/wmux/releases/download/elysium-labs-#{version}/ignamux-#{version}-arm64.dmg"
   name "ignamux"
@@ -12,5 +12,5 @@ cask "ignamux" do
 
   app "ignamux.app"
 
-  caveats "This release is unsigned and unnotarized. macOS Gatekeeper may block it on first launch."
+  caveats "This release is ad-hoc signed and unnotarized. macOS may require first-launch approval."
 end
