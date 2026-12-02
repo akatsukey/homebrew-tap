@@ -1,6 +1,6 @@
 cask "ignamux" do
-  version "4.18.0"
-  sha256 "58e0e56df07676e8307efb62379ad16d8684a6868ab3b23ba5c6f107094cfe3c"
+  version "4.18.1"
+  sha256 "37fc5a9f12765b0bcfc8a272cff5fa921d262b41370427cea8b986afd57ec3ec"
 
   url "https://github.com/akatsukey/wmux/releases/download/elysium-labs-#{version}/ignamux-#{version}-arm64.dmg"
   name "ignamux"
