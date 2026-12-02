@@ -1,6 +1,6 @@
 cask "ignamux" do
-  version "4.18.2"
-  sha256 "72929a566362ec403b34e7d926ecb850ec3ffe3e305ae1021e97c3336a5756c4"
+  version "4.18.3"
+  sha256 "a5eb0657d4d027e32c33ae0d833cd488c308ad1a8133ca757c619558ceecff09"
 
   url "https://github.com/akatsukey/wmux/releases/download/elysium-labs-#{version}/ignamux-#{version}-arm64.dmg"
   name "ignamux"
@@ -11,6 +11,4 @@ cask "ignamux" do
   depends_on macos: :ventura
 
   app "ignamux.app"
-
-  caveats "This release is ad-hoc signed and unnotarized. macOS may require first-launch approval."
 end
